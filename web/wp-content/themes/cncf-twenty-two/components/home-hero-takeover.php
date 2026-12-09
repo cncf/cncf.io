@@ -51,8 +51,8 @@ $metrics = LF_Utils::get_homepage_metrics();
 		<div class="container wrap">
 
 			<h1 class="home-hero__title">JOIN US IN<br />
-				SALT LAKE CITY<br />
-				<span>November 9 - 12</span>
+				BARCELONA<br />
+				<span>15-18 March</span>
 			</h1>
 
 			<h2 class="home-hero__description"><strong>KubeCon + CloudNativeCon</strong> is the flagship conference for cloud native.</h2>
@@ -62,15 +62,15 @@ $metrics = LF_Utils::get_homepage_metrics();
 
 			<ul class="home-hero__metric_wrapper">
 				<li>
-					<div class="wp-block-button"><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/register/?utm_source=blog&utm_medium=content&utm_campaign=45192315-KubeCon-NA-2026" class="wp-block-button__link wp-element-button" title="Buy Tickets">Buy Tickets</a></div>
+					<div class="wp-block-button"><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/register/?utm_source=cncf&utm_medium=homepage&utm_campaign=KubeCon-EU-2027&utm_content=hero" class="wp-block-button__link wp-element-button" title="Buy Tickets">Buy Tickets</a></div>
 				</li>
-				<li class="show-over-600">9K+
+				<li class="show-over-600">13K+
 					<span>Attendees</span>
 				</li>
-				<li class="show-over-600">2K+
+				<li class="show-over-600">3.6K+
 					<span>Organizations</span>
 				</li>
-				<li class="show-over-600">400+
+				<li class="show-over-600">350+
 					<span>Sessions</span>
 				</li>
 				<li class="show-over-800">∞
