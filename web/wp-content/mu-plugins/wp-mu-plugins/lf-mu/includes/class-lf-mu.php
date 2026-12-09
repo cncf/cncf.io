@@ -258,6 +258,9 @@ class Lf_Mu {
 		$this->loader->add_action( 'send_headers', $plugin_public, 'add_header_cache', 15 );
 		$this->loader->add_filter( 'the_author', $plugin_public, 'rss_author_prep' );
 		$this->loader->add_action( 'parse_request', $plugin_public, 'maybe_serve_llms_txt' );
+
+		// Disable the /random/ post redirect endpoint added in WP 7.2.
+		add_filter( 'wp_enable_random_content_redirect', '__return_false' );
 	}
 
 	/**
